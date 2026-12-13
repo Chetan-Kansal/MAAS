@@ -6,7 +6,7 @@
 [![C++17](https://img.shields.io/badge/Language-C%2B%2B17-blue.svg)](src/)
 [![MCP Compliant](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%26%20Stdio-orange.svg)](https://modelcontextprotocol.io)
 [![Ollama Ready](https://img.shields.io/badge/Ollama-Gemma%204%20Agent-purple.svg)](ollama_agent.py)
-[![Hackathon](https://img.shields.io/badge/BMSCE%20IEEE-Hacktoberfest%202026-red.svg)](#)
+[![Hackathon](https://img.shields.io/badge/IEEE-Hacktoberfest%202026-red.svg)](#)
 
 ---
 
